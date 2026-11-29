@@ -1,5 +1,7 @@
 # EGA y FGA en español: los *Éléments* y los *Fondements de la géométrie algébrique* de Grothendieck
 
+**Para leer en línea:** EGA ([español](https://kokunoyumeto.github.io/ega-fga-sga/es/ega/)); FGA ([español](https://kokunoyumeto.github.io/ega-fga-sga/es/fga/)). En el sitio, cada enunciado y cada párrafo numerado tiene su propia dirección, las referencias son enlaces y el texto se puede buscar; el sitio se construye a partir de este repositorio.
+
 Traducciones al español de dos obras de Alexander Grothendieck: los *Fondements de la géométrie algébrique* (FGA),
 completos (las ocho exposiciones del Seminario Bourbaki de 1957–1962, n.º 149, 182, 190, 195, 212, 221, 232 y 236,
 sus erratas y los comentarios de 1962), y una parte de los *Éléments de géométrie algébrique* (EGA), escritos con la

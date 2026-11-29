@@ -18,6 +18,10 @@ Los lectores de EGA I (traducción de OpenAI Codex, GPT-6.1 Sol, esfuerzo de raz
 de 2026) se publicaron el 15 de noviembre de 2026; la composición (nada sobresale del margen más de 2 pt) y la
 publicación las hizo Claude Opus 5.5 con esfuerzo high.
 
+Desde el 29 de noviembre de 2026, la traducción diplomática de EGA I no lleva notas del traductor: sus 48 notas
+«[Trad.]» (remisiones, procedencia, lecturas del impreso francés) siguen en la edición actual, y en (1.8.3) la
+diplomática da la lectura impresa, $X\to\operatorname{Spec}(A)$. Lo hizo Claude Opus 5.5 (Anthropic), esfuerzo max.
+
 La traducción pendiente de EGA (el capítulo 0 desde 0.4.4.3, el capítulo IV de EGA IV, parte 1), el cotejo y el montaje
 de EGA IV, parte 2, la aplicación del estándar terminológico a todo EGA y los catorce lectores del 25 de noviembre de 2026
 los hizo GPT-6.0 Astra (OpenAI), modo Pro de ChatGPT, en noviembre de 2026 (entrega final del 25 de noviembre; sus
